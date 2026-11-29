@@ -1,0 +1,1 @@
+select * from employees where salary = (select salary from employees where name = 'Vikram');
